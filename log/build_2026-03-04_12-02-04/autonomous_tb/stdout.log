@@ -1,0 +1,33 @@
+running develop
+Removing /home/tenz/ros2_ws/install/autonomous_tb/lib/python3.10/site-packages/autonomous-tb.egg-link (link to .)
+running egg_info
+writing ../../build/autonomous_tb/autonomous_tb.egg-info/PKG-INFO
+writing dependency_links to ../../build/autonomous_tb/autonomous_tb.egg-info/dependency_links.txt
+writing entry points to ../../build/autonomous_tb/autonomous_tb.egg-info/entry_points.txt
+writing requirements to ../../build/autonomous_tb/autonomous_tb.egg-info/requires.txt
+writing top-level names to ../../build/autonomous_tb/autonomous_tb.egg-info/top_level.txt
+reading manifest file '../../build/autonomous_tb/autonomous_tb.egg-info/SOURCES.txt'
+writing manifest file '../../build/autonomous_tb/autonomous_tb.egg-info/SOURCES.txt'
+running build
+running build_py
+running install
+running install_lib
+creating /home/tenz/ros2_ws/install/autonomous_tb/lib/python3.10/site-packages/autonomous_tb
+copying /home/tenz/ros2_ws/build/autonomous_tb/build/lib/autonomous_tb/__init__.py -> /home/tenz/ros2_ws/install/autonomous_tb/lib/python3.10/site-packages/autonomous_tb
+copying /home/tenz/ros2_ws/build/autonomous_tb/build/lib/autonomous_tb/exploration_node.py -> /home/tenz/ros2_ws/install/autonomous_tb/lib/python3.10/site-packages/autonomous_tb
+copying /home/tenz/ros2_ws/build/autonomous_tb/build/lib/autonomous_tb/data_collection_node.py -> /home/tenz/ros2_ws/install/autonomous_tb/lib/python3.10/site-packages/autonomous_tb
+byte-compiling /home/tenz/ros2_ws/install/autonomous_tb/lib/python3.10/site-packages/autonomous_tb/__init__.py to __init__.cpython-310.pyc
+byte-compiling /home/tenz/ros2_ws/install/autonomous_tb/lib/python3.10/site-packages/autonomous_tb/exploration_node.py to exploration_node.cpython-310.pyc
+byte-compiling /home/tenz/ros2_ws/install/autonomous_tb/lib/python3.10/site-packages/autonomous_tb/data_collection_node.py to data_collection_node.cpython-310.pyc
+running install_data
+copying resource/autonomous_tb -> /home/tenz/ros2_ws/install/autonomous_tb/share/ament_index/resource_index/packages
+copying package.xml -> /home/tenz/ros2_ws/install/autonomous_tb/share/autonomous_tb
+copying launch/exploration.launch.py -> /home/tenz/ros2_ws/install/autonomous_tb/share/autonomous_tb/launch
+copying config/nav2_params.yaml -> /home/tenz/ros2_ws/install/autonomous_tb/share/autonomous_tb/config
+copying config/map.yaml -> /home/tenz/ros2_ws/install/autonomous_tb/share/autonomous_tb/config
+running install_egg_info
+Copying ../../build/autonomous_tb/autonomous_tb.egg-info to /home/tenz/ros2_ws/install/autonomous_tb/lib/python3.10/site-packages/autonomous_tb-0.0.0-py3.10.egg-info
+running install_scripts
+Installing data_collection_node script to /home/tenz/ros2_ws/install/autonomous_tb/lib/autonomous_tb
+Installing exploration_node script to /home/tenz/ros2_ws/install/autonomous_tb/lib/autonomous_tb
+writing list of installed files to '/home/tenz/ros2_ws/build/autonomous_tb/install.log'

@@ -1,0 +1,21 @@
+running develop
+running egg_info
+writing autonomous_tb.egg-info/PKG-INFO
+writing dependency_links to autonomous_tb.egg-info/dependency_links.txt
+writing entry points to autonomous_tb.egg-info/entry_points.txt
+writing requirements to autonomous_tb.egg-info/requires.txt
+writing top-level names to autonomous_tb.egg-info/top_level.txt
+reading manifest file 'autonomous_tb.egg-info/SOURCES.txt'
+writing manifest file 'autonomous_tb.egg-info/SOURCES.txt'
+running build_ext
+Creating /home/tenz/ros2_ws/install/autonomous_tb/lib/python3.10/site-packages/autonomous-tb.egg-link (link to .)
+Installing data_collection_node script to /home/tenz/ros2_ws/install/autonomous_tb/lib/autonomous_tb
+Installing exploration_node script to /home/tenz/ros2_ws/install/autonomous_tb/lib/autonomous_tb
+
+Installed /home/tenz/ros2_ws/build/autonomous_tb
+running symlink_data
+symbolically linking /home/tenz/ros2_ws/build/autonomous_tb/resource/autonomous_tb -> /home/tenz/ros2_ws/install/autonomous_tb/share/ament_index/resource_index/packages
+symbolically linking /home/tenz/ros2_ws/build/autonomous_tb/package.xml -> /home/tenz/ros2_ws/install/autonomous_tb/share/autonomous_tb
+symbolically linking /home/tenz/ros2_ws/build/autonomous_tb/launch/exploration.launch.py -> /home/tenz/ros2_ws/install/autonomous_tb/share/autonomous_tb/launch
+symbolically linking /home/tenz/ros2_ws/build/autonomous_tb/config/nav2_params.yaml -> /home/tenz/ros2_ws/install/autonomous_tb/share/autonomous_tb/config
+symbolically linking /home/tenz/ros2_ws/build/autonomous_tb/config/map.yaml -> /home/tenz/ros2_ws/install/autonomous_tb/share/autonomous_tb/config

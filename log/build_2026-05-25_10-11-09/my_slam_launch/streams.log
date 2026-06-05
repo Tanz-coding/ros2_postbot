@@ -1,0 +1,21 @@
+[0.630s] Invoking command in '/home/tenz/ros2_ws/build/my_slam_launch': PYTHONPATH=/home/tenz/ros2_ws/build/my_slam_launch/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/tenz/ros2_ws/install/my_slam_launch/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/tenz/ros2_ws/build/my_slam_launch/build --no-deps symlink_data --force
+[0.828s] running develop
+[0.934s] running egg_info
+[0.934s] writing my_slam_launch.egg-info/PKG-INFO
+[0.935s] writing dependency_links to my_slam_launch.egg-info/dependency_links.txt
+[0.935s] writing entry points to my_slam_launch.egg-info/entry_points.txt
+[0.935s] writing requirements to my_slam_launch.egg-info/requires.txt
+[0.935s] writing top-level names to my_slam_launch.egg-info/top_level.txt
+[0.937s] reading manifest file 'my_slam_launch.egg-info/SOURCES.txt'
+[0.938s] writing manifest file 'my_slam_launch.egg-info/SOURCES.txt'
+[0.941s] running build_ext
+[0.941s] Creating /home/tenz/ros2_ws/install/my_slam_launch/lib/python3.10/site-packages/my-slam-launch.egg-link (link to .)
+[0.942s] Installing campus_delivery_planner script to /home/tenz/ros2_ws/install/my_slam_launch/lib/my_slam_launch
+[0.942s] Installing mission_supervisor script to /home/tenz/ros2_ws/install/my_slam_launch/lib/my_slam_launch
+[0.943s] 
+[0.944s] Installed /home/tenz/ros2_ws/build/my_slam_launch
+[0.944s] running symlink_data
+[0.944s] symbolically linking /home/tenz/ros2_ws/build/my_slam_launch/resource/my_slam_launch -> /home/tenz/ros2_ws/install/my_slam_launch/share/ament_index/resource_index/packages
+[0.944s] symbolically linking /home/tenz/ros2_ws/build/my_slam_launch/package.xml -> /home/tenz/ros2_ws/install/my_slam_launch/share/my_slam_launch
+[0.944s] error: [Errno 2] No such file or directory: '/home/tenz/ros2_ws/install/my_slam_launch/share/my_slam_launch/launch/campus_world.launch.py'
+[0.992s] Invoked command in '/home/tenz/ros2_ws/build/my_slam_launch' returned '1': PYTHONPATH=/home/tenz/ros2_ws/build/my_slam_launch/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/tenz/ros2_ws/install/my_slam_launch/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/tenz/ros2_ws/build/my_slam_launch/build --no-deps symlink_data --force

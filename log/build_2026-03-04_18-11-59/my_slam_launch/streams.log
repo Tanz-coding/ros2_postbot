@@ -1,0 +1,17 @@
+[0.724s] Invoking command in '/home/tenz/ros2_ws/build/my_slam_launch': PYTHONPATH=/home/tenz/ros2_ws/build/my_slam_launch/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/tenz/ros2_ws/install/my_slam_launch/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/tenz/ros2_ws/build/my_slam_launch/build --no-deps symlink_data
+[0.999s] running develop
+[1.136s] running egg_info
+[1.137s] writing my_slam_launch.egg-info/PKG-INFO
+[1.137s] writing dependency_links to my_slam_launch.egg-info/dependency_links.txt
+[1.137s] writing entry points to my_slam_launch.egg-info/entry_points.txt
+[1.138s] writing requirements to my_slam_launch.egg-info/requires.txt
+[1.139s] writing top-level names to my_slam_launch.egg-info/top_level.txt
+[1.141s] reading manifest file 'my_slam_launch.egg-info/SOURCES.txt'
+[1.142s] writing manifest file 'my_slam_launch.egg-info/SOURCES.txt'
+[1.143s] running build_ext
+[1.143s] Creating /home/tenz/ros2_ws/install/my_slam_launch/lib/python3.10/site-packages/my-slam-launch.egg-link (link to .)
+[1.144s] Installing mission_supervisor script to /home/tenz/ros2_ws/install/my_slam_launch/lib/my_slam_launch
+[1.144s] 
+[1.144s] Installed /home/tenz/ros2_ws/build/my_slam_launch
+[1.144s] running symlink_data
+[1.205s] Invoked command in '/home/tenz/ros2_ws/build/my_slam_launch' returned '0': PYTHONPATH=/home/tenz/ros2_ws/build/my_slam_launch/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/tenz/ros2_ws/install/my_slam_launch/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/tenz/ros2_ws/build/my_slam_launch/build --no-deps symlink_data

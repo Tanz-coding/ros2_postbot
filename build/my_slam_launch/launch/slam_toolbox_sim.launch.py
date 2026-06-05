@@ -1,0 +1,1 @@
+/home/tenz/ros2_ws/src/slam_nav2_demo/src/my_slam_launch/launch/slam_toolbox_sim.launch.py

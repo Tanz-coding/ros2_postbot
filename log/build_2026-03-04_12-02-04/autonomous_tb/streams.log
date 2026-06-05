@@ -1,0 +1,37 @@
+[0.547s] Invoking command in '/home/tenz/ros2_ws/build/autonomous_tb': PYTHONPATH=/home/tenz/ros2_ws/build/autonomous_tb/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/tenz/ros2_ws/install/autonomous_tb/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --uninstall --editable --build-directory /home/tenz/ros2_ws/build/autonomous_tb/build
+[0.701s] running develop
+[0.790s] Removing /home/tenz/ros2_ws/install/autonomous_tb/lib/python3.10/site-packages/autonomous-tb.egg-link (link to .)
+[0.806s] Invoked command in '/home/tenz/ros2_ws/build/autonomous_tb' returned '0': PYTHONPATH=/home/tenz/ros2_ws/build/autonomous_tb/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/tenz/ros2_ws/install/autonomous_tb/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --uninstall --editable --build-directory /home/tenz/ros2_ws/build/autonomous_tb/build
+[0.808s] Invoking command in '/home/tenz/ros2_ws/src/TurtleBot3-SLAM-and-Navigation-using-ROS-2': PYTHONPATH=/home/tenz/ros2_ws/build/autonomous_tb/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/tenz/ros2_ws/install/autonomous_tb/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/autonomous_tb build --build-base /home/tenz/ros2_ws/build/autonomous_tb/build install --record /home/tenz/ros2_ws/build/autonomous_tb/install.log --single-version-externally-managed install_data --force
+[0.951s] running egg_info
+[0.954s] writing ../../build/autonomous_tb/autonomous_tb.egg-info/PKG-INFO
+[0.954s] writing dependency_links to ../../build/autonomous_tb/autonomous_tb.egg-info/dependency_links.txt
+[0.954s] writing entry points to ../../build/autonomous_tb/autonomous_tb.egg-info/entry_points.txt
+[0.954s] writing requirements to ../../build/autonomous_tb/autonomous_tb.egg-info/requires.txt
+[0.954s] writing top-level names to ../../build/autonomous_tb/autonomous_tb.egg-info/top_level.txt
+[0.955s] reading manifest file '../../build/autonomous_tb/autonomous_tb.egg-info/SOURCES.txt'
+[0.961s] writing manifest file '../../build/autonomous_tb/autonomous_tb.egg-info/SOURCES.txt'
+[0.961s] running build
+[0.961s] running build_py
+[0.961s] running install
+[0.961s] running install_lib
+[0.962s] creating /home/tenz/ros2_ws/install/autonomous_tb/lib/python3.10/site-packages/autonomous_tb
+[0.962s] copying /home/tenz/ros2_ws/build/autonomous_tb/build/lib/autonomous_tb/__init__.py -> /home/tenz/ros2_ws/install/autonomous_tb/lib/python3.10/site-packages/autonomous_tb
+[0.962s] copying /home/tenz/ros2_ws/build/autonomous_tb/build/lib/autonomous_tb/exploration_node.py -> /home/tenz/ros2_ws/install/autonomous_tb/lib/python3.10/site-packages/autonomous_tb
+[0.963s] copying /home/tenz/ros2_ws/build/autonomous_tb/build/lib/autonomous_tb/data_collection_node.py -> /home/tenz/ros2_ws/install/autonomous_tb/lib/python3.10/site-packages/autonomous_tb
+[0.963s] byte-compiling /home/tenz/ros2_ws/install/autonomous_tb/lib/python3.10/site-packages/autonomous_tb/__init__.py to __init__.cpython-310.pyc
+[0.963s] byte-compiling /home/tenz/ros2_ws/install/autonomous_tb/lib/python3.10/site-packages/autonomous_tb/exploration_node.py to exploration_node.cpython-310.pyc
+[0.966s] byte-compiling /home/tenz/ros2_ws/install/autonomous_tb/lib/python3.10/site-packages/autonomous_tb/data_collection_node.py to data_collection_node.cpython-310.pyc
+[0.967s] running install_data
+[0.968s] copying resource/autonomous_tb -> /home/tenz/ros2_ws/install/autonomous_tb/share/ament_index/resource_index/packages
+[0.968s] copying package.xml -> /home/tenz/ros2_ws/install/autonomous_tb/share/autonomous_tb
+[0.968s] copying launch/exploration.launch.py -> /home/tenz/ros2_ws/install/autonomous_tb/share/autonomous_tb/launch
+[0.968s] copying config/nav2_params.yaml -> /home/tenz/ros2_ws/install/autonomous_tb/share/autonomous_tb/config
+[0.968s] copying config/map.yaml -> /home/tenz/ros2_ws/install/autonomous_tb/share/autonomous_tb/config
+[0.968s] running install_egg_info
+[0.968s] Copying ../../build/autonomous_tb/autonomous_tb.egg-info to /home/tenz/ros2_ws/install/autonomous_tb/lib/python3.10/site-packages/autonomous_tb-0.0.0-py3.10.egg-info
+[0.969s] running install_scripts
+[0.984s] Installing data_collection_node script to /home/tenz/ros2_ws/install/autonomous_tb/lib/autonomous_tb
+[0.984s] Installing exploration_node script to /home/tenz/ros2_ws/install/autonomous_tb/lib/autonomous_tb
+[0.984s] writing list of installed files to '/home/tenz/ros2_ws/build/autonomous_tb/install.log'
+[1.000s] Invoked command in '/home/tenz/ros2_ws/src/TurtleBot3-SLAM-and-Navigation-using-ROS-2' returned '0': PYTHONPATH=/home/tenz/ros2_ws/build/autonomous_tb/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/tenz/ros2_ws/install/autonomous_tb/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/autonomous_tb build --build-base /home/tenz/ros2_ws/build/autonomous_tb/build install --record /home/tenz/ros2_ws/build/autonomous_tb/install.log --single-version-externally-managed install_data --force

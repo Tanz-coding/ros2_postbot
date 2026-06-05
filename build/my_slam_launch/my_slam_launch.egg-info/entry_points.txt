@@ -1,0 +1,4 @@
+[console_scripts]
+campus_delivery_planner = my_slam_launch.campus_delivery_planner:main
+mission_supervisor = my_slam_launch.mission_supervisor:main
+

@@ -1,0 +1,4 @@
+[console_scripts]
+data_collection_node = autonomous_tb.data_collection_node:main
+exploration_node = autonomous_tb.exploration_node:main
+

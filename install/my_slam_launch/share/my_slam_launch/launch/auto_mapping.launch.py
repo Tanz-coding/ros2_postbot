@@ -1,0 +1,1 @@
+/home/tenz/ros2_ws/build/my_slam_launch/launch/auto_mapping.launch.py

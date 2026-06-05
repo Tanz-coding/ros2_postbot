@@ -1,0 +1,140 @@
+[0.568s] DEBUG:colcon:Command line arguments: ['/usr/bin/colcon', 'build', '--symlink-install', '--packages-select', 'autonomous_tb']
+[0.568s] DEBUG:colcon:Parsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='build', build_base='build', install_base='install', merge_install=False, symlink_install=True, test_result_base=None, continue_on_error=False, executor='parallel', parallel_workers=16, event_handlers=None, ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['.'], packages_ignore=None, packages_ignore_regex=None, paths=None, packages_up_to=None, packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=['autonomous_tb'], packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, allow_overriding=[], cmake_args=None, cmake_target=None, cmake_target_skip_unavailable=False, cmake_clean_cache=False, cmake_clean_first=False, cmake_force_configure=False, ament_cmake_args=None, catkin_cmake_args=None, catkin_skip_building_tests=False, verb_parser=<colcon_defaults.argument_parser.defaults.DefaultArgumentsDecorator object at 0x75b86982baf0>, verb_extension=<colcon_core.verb.build.BuildVerb object at 0x75b86982b4f0>, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0x75b86982b4f0>>)
+[0.798s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) check parameters
+[0.798s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) check parameters
+[0.798s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) check parameters
+[0.798s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) check parameters
+[0.798s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) discover
+[0.798s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) discover
+[0.798s] INFO:colcon.colcon_core.package_discovery:Crawling recursively for packages in '/home/tenz/ros2_ws'
+[0.798s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ignore', 'ignore_ament_install']
+[0.799s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore'
+[0.799s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore_ament_install'
+[0.799s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_pkg']
+[0.799s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_pkg'
+[0.799s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_meta']
+[0.799s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_meta'
+[0.799s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ros']
+[0.799s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ros'
+[0.807s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['cmake', 'python']
+[0.807s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'cmake'
+[0.807s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python'
+[0.807s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['python_setup_py']
+[0.807s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python_setup_py'
+[0.807s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extensions ['ignore', 'ignore_ament_install']
+[0.807s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extension 'ignore'
+[0.808s] Level 1:colcon.colcon_core.package_identification:_identify(build) ignored
+[0.808s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extensions ['ignore', 'ignore_ament_install']
+[0.808s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extension 'ignore'
+[0.808s] Level 1:colcon.colcon_core.package_identification:_identify(install) ignored
+[0.808s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extensions ['ignore', 'ignore_ament_install']
+[0.808s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extension 'ignore'
+[0.808s] Level 1:colcon.colcon_core.package_identification:_identify(log) ignored
+[0.809s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ignore', 'ignore_ament_install']
+[0.809s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore'
+[0.809s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore_ament_install'
+[0.809s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_pkg']
+[0.809s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_pkg'
+[0.809s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_meta']
+[0.809s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_meta'
+[0.809s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ros']
+[0.809s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ros'
+[0.809s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['cmake', 'python']
+[0.809s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'cmake'
+[0.809s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python'
+[0.809s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['python_setup_py']
+[0.809s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python_setup_py'
+[0.809s] Level 1:colcon.colcon_core.package_identification:_identify(src/TurtleBot3-SLAM-and-Navigation-using-ROS-2) by extensions ['ignore', 'ignore_ament_install']
+[0.809s] Level 1:colcon.colcon_core.package_identification:_identify(src/TurtleBot3-SLAM-and-Navigation-using-ROS-2) by extension 'ignore'
+[0.809s] Level 1:colcon.colcon_core.package_identification:_identify(src/TurtleBot3-SLAM-and-Navigation-using-ROS-2) by extension 'ignore_ament_install'
+[0.809s] Level 1:colcon.colcon_core.package_identification:_identify(src/TurtleBot3-SLAM-and-Navigation-using-ROS-2) by extensions ['colcon_pkg']
+[0.809s] Level 1:colcon.colcon_core.package_identification:_identify(src/TurtleBot3-SLAM-and-Navigation-using-ROS-2) by extension 'colcon_pkg'
+[0.809s] Level 1:colcon.colcon_core.package_identification:_identify(src/TurtleBot3-SLAM-and-Navigation-using-ROS-2) by extensions ['colcon_meta']
+[0.809s] Level 1:colcon.colcon_core.package_identification:_identify(src/TurtleBot3-SLAM-and-Navigation-using-ROS-2) by extension 'colcon_meta'
+[0.809s] Level 1:colcon.colcon_core.package_identification:_identify(src/TurtleBot3-SLAM-and-Navigation-using-ROS-2) by extensions ['ros']
+[0.809s] Level 1:colcon.colcon_core.package_identification:_identify(src/TurtleBot3-SLAM-and-Navigation-using-ROS-2) by extension 'ros'
+[0.812s] DEBUG:colcon.colcon_core.package_identification:Package 'src/TurtleBot3-SLAM-and-Navigation-using-ROS-2' with type 'ros.ament_python' and name 'autonomous_tb'
+[0.812s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) using defaults
+[0.812s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) discover
+[0.812s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) using defaults
+[0.812s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) discover
+[0.812s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) using defaults
+[0.830s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) check parameters
+[0.830s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) discover
+[0.833s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 1 installed packages in /home/tenz/ros2_ws/install
+[0.834s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 328 installed packages in /opt/ros/humble
+[0.842s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) using defaults
+[0.868s] Level 5:colcon.colcon_core.verb:set package 'autonomous_tb' build argument 'cmake_args' from command line to 'None'
+[0.868s] Level 5:colcon.colcon_core.verb:set package 'autonomous_tb' build argument 'cmake_target' from command line to 'None'
+[0.868s] Level 5:colcon.colcon_core.verb:set package 'autonomous_tb' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.868s] Level 5:colcon.colcon_core.verb:set package 'autonomous_tb' build argument 'cmake_clean_cache' from command line to 'False'
+[0.868s] Level 5:colcon.colcon_core.verb:set package 'autonomous_tb' build argument 'cmake_clean_first' from command line to 'False'
+[0.868s] Level 5:colcon.colcon_core.verb:set package 'autonomous_tb' build argument 'cmake_force_configure' from command line to 'False'
+[0.868s] Level 5:colcon.colcon_core.verb:set package 'autonomous_tb' build argument 'ament_cmake_args' from command line to 'None'
+[0.868s] Level 5:colcon.colcon_core.verb:set package 'autonomous_tb' build argument 'catkin_cmake_args' from command line to 'None'
+[0.868s] Level 5:colcon.colcon_core.verb:set package 'autonomous_tb' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.868s] DEBUG:colcon.colcon_core.verb:Building package 'autonomous_tb' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/tenz/ros2_ws/build/autonomous_tb', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/tenz/ros2_ws/install/autonomous_tb', 'merge_install': False, 'path': '/home/tenz/ros2_ws/src/TurtleBot3-SLAM-and-Navigation-using-ROS-2', 'symlink_install': True, 'test_result_base': None}
+[0.868s] INFO:colcon.colcon_core.executor:Executing jobs using 'parallel' executor
+[0.869s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete
+[0.870s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/tenz/ros2_ws/src/TurtleBot3-SLAM-and-Navigation-using-ROS-2' with build type 'ament_python'
+[0.870s] Level 1:colcon.colcon_core.shell:create_environment_hook('autonomous_tb', 'ament_prefix_path')
+[0.874s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[0.874s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/tenz/ros2_ws/install/autonomous_tb/share/autonomous_tb/hook/ament_prefix_path.ps1'
+[0.874s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/tenz/ros2_ws/install/autonomous_tb/share/autonomous_tb/hook/ament_prefix_path.dsv'
+[0.875s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/tenz/ros2_ws/install/autonomous_tb/share/autonomous_tb/hook/ament_prefix_path.sh'
+[0.876s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.876s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[1.036s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/tenz/ros2_ws/src/TurtleBot3-SLAM-and-Navigation-using-ROS-2'
+[1.036s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[1.036s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[1.372s] DEBUG:colcon.colcon_core.task.python.build:While undoing a previous installation files outside the Python library path are being ignored: /home/tenz/ros2_ws/install/autonomous_tb/share/ament_index/resource_index/packages/autonomous_tb
+[1.372s] DEBUG:colcon.colcon_core.task.python.build:While undoing a previous installation files outside the Python library path are being ignored: /home/tenz/ros2_ws/install/autonomous_tb/share/autonomous_tb/package.xml
+[1.372s] DEBUG:colcon.colcon_core.task.python.build:While undoing a previous installation files outside the Python library path are being ignored: /home/tenz/ros2_ws/install/autonomous_tb/share/autonomous_tb/launch/exploration.launch.py
+[1.372s] DEBUG:colcon.colcon_core.task.python.build:While undoing a previous installation files outside the Python library path are being ignored: /home/tenz/ros2_ws/install/autonomous_tb/share/autonomous_tb/config/nav2_params.yaml
+[1.372s] DEBUG:colcon.colcon_core.task.python.build:While undoing a previous installation files outside the Python library path are being ignored: /home/tenz/ros2_ws/install/autonomous_tb/share/autonomous_tb/config/map.yaml
+[1.372s] DEBUG:colcon.colcon_core.task.python.build:While undoing a previous installation files outside the Python library path are being ignored: /home/tenz/ros2_ws/install/autonomous_tb/lib/autonomous_tb/data_collection_node
+[1.372s] DEBUG:colcon.colcon_core.task.python.build:While undoing a previous installation files outside the Python library path are being ignored: /home/tenz/ros2_ws/install/autonomous_tb/lib/autonomous_tb/exploration_node
+[1.377s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/tenz/ros2_ws/build/autonomous_tb': PYTHONPATH=/home/tenz/ros2_ws/build/autonomous_tb/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/tenz/ros2_ws/install/autonomous_tb/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/tenz/ros2_ws/build/autonomous_tb/build --no-deps symlink_data --force
+[1.643s] Level 1:colcon.colcon_core.shell:create_environment_hook('autonomous_tb', 'pythonpath_develop')
+[1.643s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/tenz/ros2_ws/build/autonomous_tb/share/autonomous_tb/hook/pythonpath_develop.ps1'
+[1.644s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/tenz/ros2_ws/build/autonomous_tb' returned '0': PYTHONPATH=/home/tenz/ros2_ws/build/autonomous_tb/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/tenz/ros2_ws/install/autonomous_tb/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/tenz/ros2_ws/build/autonomous_tb/build --no-deps symlink_data --force
+[1.644s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/tenz/ros2_ws/build/autonomous_tb/share/autonomous_tb/hook/pythonpath_develop.dsv'
+[1.645s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/tenz/ros2_ws/build/autonomous_tb/share/autonomous_tb/hook/pythonpath_develop.sh'
+[1.650s] Level 1:colcon.colcon_core.environment:checking '/home/tenz/ros2_ws/install/autonomous_tb' for CMake module files
+[1.650s] Level 1:colcon.colcon_core.environment:checking '/home/tenz/ros2_ws/install/autonomous_tb' for CMake config files
+[1.651s] Level 1:colcon.colcon_core.environment:checking '/home/tenz/ros2_ws/install/autonomous_tb/lib'
+[1.651s] Level 1:colcon.colcon_core.environment:checking '/home/tenz/ros2_ws/install/autonomous_tb/bin'
+[1.651s] Level 1:colcon.colcon_core.environment:checking '/home/tenz/ros2_ws/install/autonomous_tb/lib/pkgconfig/autonomous_tb.pc'
+[1.651s] Level 1:colcon.colcon_core.environment:checking '/home/tenz/ros2_ws/install/autonomous_tb/lib/python3.10/site-packages'
+[1.651s] Level 1:colcon.colcon_core.shell:create_environment_hook('autonomous_tb', 'pythonpath')
+[1.652s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/tenz/ros2_ws/install/autonomous_tb/share/autonomous_tb/hook/pythonpath.ps1'
+[1.652s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/tenz/ros2_ws/install/autonomous_tb/share/autonomous_tb/hook/pythonpath.dsv'
+[1.652s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/tenz/ros2_ws/install/autonomous_tb/share/autonomous_tb/hook/pythonpath.sh'
+[1.653s] Level 1:colcon.colcon_core.environment:checking '/home/tenz/ros2_ws/install/autonomous_tb/bin'
+[1.653s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(autonomous_tb)
+[1.653s] INFO:colcon.colcon_core.shell:Creating package script '/home/tenz/ros2_ws/install/autonomous_tb/share/autonomous_tb/package.ps1'
+[1.654s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/tenz/ros2_ws/install/autonomous_tb/share/autonomous_tb/package.dsv'
+[1.654s] INFO:colcon.colcon_core.shell:Creating package script '/home/tenz/ros2_ws/install/autonomous_tb/share/autonomous_tb/package.sh'
+[1.655s] INFO:colcon.colcon_core.shell:Creating package script '/home/tenz/ros2_ws/install/autonomous_tb/share/autonomous_tb/package.bash'
+[1.656s] INFO:colcon.colcon_core.shell:Creating package script '/home/tenz/ros2_ws/install/autonomous_tb/share/autonomous_tb/package.zsh'
+[1.656s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/tenz/ros2_ws/install/autonomous_tb/share/colcon-core/packages/autonomous_tb)
+[1.657s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:closing loop
+[1.657s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:loop closed
+[1.657s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete finished with '0'
+[1.657s] DEBUG:colcon.colcon_core.event_reactor:joining thread
+[1.718s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.notify_send': Could not find 'notify-send'
+[1.718s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.terminal_notifier': Not used on non-Darwin systems
+[1.718s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.win32': Not used on non-Windows systems
+[1.718s] INFO:colcon.colcon_notification.desktop_notification:Sending desktop notification using 'notify2'
+[1.718s] DEBUG:colcon.colcon_notification.desktop_notification.notify2:Failed to initialize notify2: org.freedesktop.DBus.Error.FileNotFound: Failed to connect to socket /run/user/1000/bus: No such file or directory
+[1.718s] DEBUG:colcon.colcon_core.event_reactor:joined thread
+[1.718s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/tenz/ros2_ws/install/local_setup.ps1'
+[1.719s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/tenz/ros2_ws/install/_local_setup_util_ps1.py'
+[1.720s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/tenz/ros2_ws/install/setup.ps1'
+[1.721s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/tenz/ros2_ws/install/local_setup.sh'
+[1.723s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/tenz/ros2_ws/install/_local_setup_util_sh.py'
+[1.723s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/tenz/ros2_ws/install/setup.sh'
+[1.724s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/tenz/ros2_ws/install/local_setup.bash'
+[1.724s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/tenz/ros2_ws/install/setup.bash'
+[1.725s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/tenz/ros2_ws/install/local_setup.zsh'
+[1.726s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/tenz/ros2_ws/install/setup.zsh'
